@@ -77,4 +77,4 @@ covering team performance, batting/bowling records, season-wise stats, and award
 
 ## 📄 License
 
-MIT License — free to use with attribution.
+MIT License - free to use with attribution.
